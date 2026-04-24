@@ -1,0 +1,17 @@
+<!-- Plugin Configuration File. Read more: https://plugins.jetbrains.com/docs/intellij/plugin-configuration-file.html -->
+<idea-plugin>
+    <id>com.github.thurain11.trhintellijtheme</id>
+    <name>trh-intellij-theme</name>
+    <vendor>thurain11</vendor>
+
+    <depends>com.intellij.modules.platform</depends>
+
+    <resource-bundle>messages.MyBundle</resource-bundle>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <themeProvider id="trh.custom.theme" path="theme/trh.theme.json"/>
+        <bundledColorScheme path="/trh_scheme"/>
+        <toolWindow factoryClass="com.github.thurain11.trhintellijtheme.toolWindow.MyToolWindowFactory" id="MyToolWindow"/>
+        <postStartupActivity implementation="com.github.thurain11.trhintellijtheme.startup.MyProjectActivity" />
+    </extensions>
+</idea-plugin>

@@ -9,6 +9,8 @@
     <resource-bundle>messages.MyBundle</resource-bundle>
 
     <extensions defaultExtensionNs="com.intellij">
+        <themeProvider id="trh.custom.theme" path="theme/trh.theme.json"/>
+        <bundledColorScheme path="/trh_scheme"/>
         <toolWindow factoryClass="com.github.thurain11.trhintellijtheme.toolWindow.MyToolWindowFactory" id="MyToolWindow"/>
         <postStartupActivity implementation="com.github.thurain11.trhintellijtheme.startup.MyProjectActivity" />
     </extensions>
